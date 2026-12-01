@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [1.3.6] - 2026-12-01
+
+### Fixed
+
+- Restore panel padding and radius for Adobe Spectrum app wrapper (`#root > .spectrum`)
+
 ## [1.3.5] - 2026-10-26
 
 ### Fixed
