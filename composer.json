@@ -15,9 +15,18 @@
     "magento/framework": "^103.0",
     "mage-os/module-theme-adminhtml-switcher": "^1.0"
   },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://mirror.mage-os.org"
+    }
+  ],
   "autoload": {
     "files": [
       "registration.php"
     ]
+  },
+  "config": {
+    "allow-plugins": false
   }
 }
